@@ -1,4 +1,4 @@
-# WORK-IN-PROGRESS
+# THIS PAGE IS A WORK-IN-PROGRESS
 
 `LIEE : Immortal Idol 'Lilia'` was created in collaboration with PixPrucer to expand LIEE's language capabilities to include Polish. 
 Through cross-language synthesis, their language capabilities can now support virtually any language.
