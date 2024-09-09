@@ -1,5 +1,3 @@
-# DIFFSINGER LIEE : Immortal Idol 'Lilia' - Usage Guide
-
 Thank you for taking a look at `LIEE : Immortal Idol 'Lilia'`'s usage guide!<br>
 _A special thank you to tigermeat, who allowed me to adapt Tiger's usage guide for LIEE._
 
