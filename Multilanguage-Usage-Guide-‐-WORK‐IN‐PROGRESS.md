@@ -32,7 +32,7 @@ More language compatibility via phonemizer will be available in the future.
 | Language | Status | Language | Status |
 | --- | --- | --- | --- | 
 | English | ✅ <a href="#-English-">Complete </a> | Chinese | ✅ <a href="#-Chinese-">Complete</a>
-| Filipino | 🔜 In-progress | French | ✅ <a href="#-French-">Complete</a> 
+| Filipino | ✅ <a href="#-Filipino-">Complete</a> | French | ✅ <a href="#-French-">Complete</a> 
 | German | 🔜 In-progress | Japanese | ✅ <a href="#-Japanese-">Complete</a> 
 | Korean | ✅ <a href="#-Korean-">Complete</a> | Italian | 🔜 In-progress |
 | Polish | ✅ <a href="#-Polish-">Complete</a> | Portuguese | ✅ <a href="#-Portuguese-">Complete</a>
