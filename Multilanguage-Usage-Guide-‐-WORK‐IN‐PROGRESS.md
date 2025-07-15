@@ -12,7 +12,7 @@ Through cross-language synthesis, `LIEE : Immortal Idol 'Lilia'`'s language capa
 
 Phonetic hints are words and sounds broken down into phonemes in OpenUTAU. Phonemes, which are distinct sounds, are represented by letters in **PixPrucer LIEE Adapted Phonemes**. 
 
-For a comprehensive list of phonemes and substitutions, please see here: [[link]](https://docs.google.com/spreadsheets/d/1lD0NB543I52iGd8glZ9CzfirQeiqjQCHm3B8sj6Yduo/edit?gid=0#gid=0)
+For a comprehensive list of phonemes and substitutions, please see here: [[link]](https://docs.google.com/spreadsheets/d/1TscwRbIUsWhuyvjjYAhd5qbk91NDiiM9mkRDGwpRwSc/edit?usp=sharing)
 
 | Word | Phonetic Hint | 
 | ---  | --- |
