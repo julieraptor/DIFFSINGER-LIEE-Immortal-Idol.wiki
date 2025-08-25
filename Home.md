@@ -29,14 +29,14 @@ _**NOTE:** `LIEE : Immortal Idol 'Lilia'` may not always be compatible in future
 <br>
 
 #### 🦋 Method 1
-1. Install the latest version of **OpenUTAU**: https://github.com/stakira/OpenUtau/releases/tag/build%2F0.1.327
+1. Install the latest version of **OpenUTAU**: https://github.com/stakira/OpenUtau/releases
 2. At the top menu, ensure the beta version of OpenUTAU is enabled. Go to **Tools > Preferences > Advanced > Beta ON**.
 3. Drag-and-drop `LIEE Immortal Idol 'Lilia'.zip` into the OpenUTAU editor.
 4. Follow the prompts to finish installing.
 5. Be sure to change the phonemizer as needed.
 
 #### 🦋 Method 2
-1. Install the latest version of **OpenUTAU**: https://github.com/stakira/OpenUtau/releases/tag/build%2F0.1.327
+1. Install the latest version of **OpenUTAU**: https://github.com/stakira/OpenUtau/releases
 2. At the top menu, ensure the beta version of OpenUTAU is enabled.
 Go to **Tools > Preferences > Advanced > Beta ON**.
 3. Extract `LIEE Immortal Idol 'Lilia'.zip` to the Singers folder of OpenUTAU.
@@ -44,7 +44,7 @@ Go to **Tools > Preferences > Advanced > Beta ON**.
 5. `LIEE Immortal Idol 'Lilia'` should now appear in your list of singers.
 
 #### 🦋 Method 3
-1. Install the latest version of **OpenUTAU**: https://github.com/stakira/OpenUtau/releases/tag/build%2F0.1.327
+1. Install the latest version of **OpenUTAU**: https://github.com/stakira/OpenUtau/releases
 2. At the top menu, ensure the beta version of OpenUTAU is enabled. Go to **Tools > Preferences > Advanced > Beta ON**.
 3. Navigate to **Tools > Install Singer**.
 4. Navigate to where you saved `LIEE Immortal Idol 'Lilia'.zip`. 
@@ -119,7 +119,7 @@ Ensure that you have the correct Diffsinger phonemizer installed.
 | French | [millefeuille_phonemizer-dll_dsdict.rar](https://github.com/imsupposedto/Millefeuille-DiffSinger-French/tree/main) |
 | Vietnamese | [link here] |
 | Polish | [link here]
-|Tagalog | [link here]
+|Tagalog | [Diffsinger_Filipino_Phonemizer](https://github.com/julieraptor/Diffsinger-Filipino-Phonemizer)
 
 ## ❓ I want to post my work I created with LIEE : Immortal Idol 'Lilia'.
 When posting your work, please tag it with `#LIEEREY`!
